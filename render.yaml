@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: tiktok-bot-backend
+    env: node
+    buildCommand: npm install && npx playwright install chromium
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 3000
+    disk:
+      name: user-data
+      mountPath: /opt/render/project/src/user_data
+      sizeGB: 1

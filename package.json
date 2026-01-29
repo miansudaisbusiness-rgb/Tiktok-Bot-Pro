@@ -1,0 +1,14 @@
+{
+    "name": "tiktok-bot-pro",
+    "version": "1.0.0",
+    "description": "TikTok Auto Follow Bot Pro",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2",
+        "playwright": "^1.40.0"
+    }
+}
